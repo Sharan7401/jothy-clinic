@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jothy-clinic-eight.vercel.app/sitemap.xml
