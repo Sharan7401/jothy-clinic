@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-forest: #0b2e26;
+    --color-pine: #0a4033;
+    --color-emerald-deep: #0b4a3b;
+    --color-emerald: #1a7a61;
+    --color-mint: #4bd08a;
+    --color-lime: #9bc35a;
+    --color-sage: #5e9c7e;
+    --color-muted: #3d4f48;
+    --color-bg: #f7f8f5;
+    --color-surface: #eef1eb;
+    --color-surface-alt: #eaefe6;
+    --color-border: #dce3d6;
+    --color-lime-soft: #eaf6cf;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Schibsted Grotesk', 'Inter', sans-serif;
+    letter-spacing: -0.025em;
+  }
+}
