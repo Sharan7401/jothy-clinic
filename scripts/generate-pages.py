@@ -60,6 +60,8 @@ for p in (root/'public/pages').rglob('*.html'):
  s=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="'+html.escape(desc,quote=True)+'">',s)
  metadata=f'<link rel="canonical" href="{base+path}"><meta property="og:type" content="website"><meta property="og:title" content="{html.escape(title or p.stem.replace("-"," ").title()+" | Jothy Clinic",quote=True)}"><meta property="og:description" content="{html.escape(desc,quote=True)}"><meta property="og:url" content="{base+path}"><meta property="og:image" content="{base}/mirror/dr-surender-consult.jpg"><meta name="twitter:card" content="summary_large_image">'
  s=s.replace('</head>',metadata+'</head>')
+ if '<h1>' not in s:
+  s=s.replace('<main id="main">','<main id="main"><h1>'+('Our doctors' if path=='/team' else 'Clinic services in Puducherry')+'</h1>')
  if '/stories/' in path or '/conditions/' in path:
   s=s.replace('</head>','<meta name="robots" content="noindex,follow"></head>')
  else: urls.append(base+path)
